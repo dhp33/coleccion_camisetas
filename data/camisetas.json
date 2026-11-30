@@ -2501,5 +2501,24 @@
         ],
         "fotoFrontal": "000130_foto1.webp",
         "fotoTrasera": "000130_foto2.webp"
+    },
+    {
+        "id": 131,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Selección",
+        "pais": "Inglaterra",
+        "nombre": "Selección Aliada",
+        "anio": 1942,
+        "marca": "Coolligan",
+        "modelo": "Portero",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000131_foto1.webp"
+        ],
+        "fotoFrontal": "000131_foto1.webp",
+        "fotoTrasera": ""
     }
 ]
