@@ -1254,3 +1254,39 @@ button:hover, .boton-secundario:hover { filter: brightness(1.15); }
 .lista-equipos-corta {
     justify-content: center;
 }
+
+/* =====================================================
+   PORTADA PÚBLICA: DISTRIBUCIÓN CENTRADA DE DEPORTES
+   ===================================================== */
+
+.estadisticas-deportes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 16px;
+}
+
+/* Escritorio: 3 tarjetas por fila */
+.estadisticas-deportes > .deporte-card {
+    flex: 0 1 calc((100% - 32px) / 3);
+}
+
+/* Mensajes a todo el ancho */
+.estadisticas-deportes > .mensaje-estadisticas {
+    flex: 0 0 100%;
+}
+
+/* Pantallas medianas: 2 tarjetas por fila */
+@media (max-width: 1050px) {
+    .estadisticas-deportes > .deporte-card {
+        flex-basis: calc((100% - 16px) / 2);
+    }
+}
+
+/* Móviles: 1 tarjeta por fila */
+@media (max-width: 700px) {
+    .estadisticas-deportes > .deporte-card {
+        flex-basis: 100%;
+    }
+}

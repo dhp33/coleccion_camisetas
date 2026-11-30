@@ -126,6 +126,7 @@ function obtenerIconoDeporte(deporte) {
 
     const iconos = {
         "futbol": "⚽",
+		"futbol sala": "⚽",
         "rugby": "🏉",
         "baloncesto": "🏀",
         "basket": "🏀",

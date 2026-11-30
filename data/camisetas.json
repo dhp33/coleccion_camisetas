@@ -450,7 +450,7 @@
         "caracter": "Club",
         "pais": "España",
         "nombre": "Real Madrid",
-        "anio": 1999,
+        "anio": 1998,
         "marca": "Adidas",
         "modelo": "Local",
         "jugador": "",
@@ -2075,5 +2075,431 @@
         ],
         "fotoFrontal": "000108_foto1.webp",
         "fotoTrasera": ""
+    },
+    {
+        "id": 109,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Selección",
+        "pais": "España",
+        "nombre": "Selección Española",
+        "anio": 2014,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000109_foto1.webp"
+        ],
+        "fotoFrontal": "000109_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 110,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2002,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "Raúl",
+        "dorsal": "7",
+        "descripcion": "",
+        "fotos": [
+            "000110_foto1.webp",
+            "000110_foto2.webp"
+        ],
+        "fotoFrontal": "000110_foto1.webp",
+        "fotoTrasera": "000110_foto2.webp"
+    },
+    {
+        "id": 111,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Cádiz CF",
+        "anio": 2020,
+        "marca": "Givova",
+        "modelo": "Especial",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000111_foto1.webp"
+        ],
+        "fotoFrontal": "000111_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 112,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Argentina",
+        "nombre": "CA River Plate",
+        "anio": 2018,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000112_foto1.webp"
+        ],
+        "fotoFrontal": "000112_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 113,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Sevilla FC",
+        "anio": 2015,
+        "marca": "New Balance",
+        "modelo": "Visitante",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000113_foto1.webp"
+        ],
+        "fotoFrontal": "000113_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 114,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2016,
+        "marca": "Adidas",
+        "modelo": "Visitante",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000114_foto1.webp"
+        ],
+        "fotoFrontal": "000114_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 115,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 1996,
+        "marca": "Kelme",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000115_foto1.webp"
+        ],
+        "fotoFrontal": "000115_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 116,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2021,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "Karim Benzema",
+        "dorsal": "9",
+        "descripcion": "",
+        "fotos": [
+            "000116_foto1.webp",
+            "000116_foto2.webp"
+        ],
+        "fotoFrontal": "000116_foto1.webp",
+        "fotoTrasera": "000116_foto2.webp"
+    },
+    {
+        "id": 117,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2017,
+        "marca": "Adidas",
+        "modelo": "Tercera",
+        "jugador": "Cristiano Ronaldo",
+        "dorsal": "7",
+        "descripcion": "",
+        "fotos": [
+            "000117_foto1.webp",
+            "000117_foto2.webp"
+        ],
+        "fotoFrontal": "000117_foto1.webp",
+        "fotoTrasera": "000117_foto2.webp"
+    },
+    {
+        "id": 118,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Italia",
+        "nombre": "AS Roma",
+        "anio": 2018,
+        "marca": "Nike",
+        "modelo": "Local",
+        "jugador": "Francesco Totti",
+        "dorsal": "10",
+        "descripcion": "",
+        "fotos": [
+            "000118_foto1.webp",
+            "000118_foto2.webp"
+        ],
+        "fotoFrontal": "000118_foto1.webp",
+        "fotoTrasera": "000118_foto2.webp"
+    },
+    {
+        "id": 119,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Betis",
+        "anio": 2021,
+        "marca": "Kappa",
+        "modelo": "Especial",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000119_foto1.webp"
+        ],
+        "fotoFrontal": "000119_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 120,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 1997,
+        "marca": "Kelme",
+        "modelo": "Especial",
+        "jugador": "",
+        "dorsal": "7",
+        "descripcion": "",
+        "fotos": [
+            "000120_foto1.webp",
+            "000120_foto2.webp"
+        ],
+        "fotoFrontal": "000120_foto1.webp",
+        "fotoTrasera": "000120_foto2.webp"
+    },
+    {
+        "id": 121,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 1998,
+        "marca": "Adidas",
+        "modelo": "Visitante",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000121_foto1.webp"
+        ],
+        "fotoFrontal": "000121_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 122,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Selección",
+        "pais": "Inglaterra",
+        "nombre": "Selección Inglesa",
+        "anio": 2006,
+        "marca": "Umbro",
+        "modelo": "Local",
+        "jugador": "David Beckham",
+        "dorsal": "7",
+        "descripcion": "",
+        "fotos": [
+            "000122_foto1.webp",
+            "000122_foto2.webp"
+        ],
+        "fotoFrontal": "000122_foto1.webp",
+        "fotoTrasera": "000122_foto2.webp"
+    },
+    {
+        "id": 123,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Alemania",
+        "nombre": "Borussia Dortmund",
+        "anio": 2020,
+        "marca": "Puma",
+        "modelo": "Especial",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000123_foto1.webp"
+        ],
+        "fotoFrontal": "000123_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 124,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Sociedad",
+        "anio": 2002,
+        "marca": "Astore",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000124_foto1.webp"
+        ],
+        "fotoFrontal": "000124_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 125,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2018,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000125_foto1.webp"
+        ],
+        "fotoFrontal": "000125_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 126,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Selección",
+        "pais": "Argentina",
+        "nombre": "Selección Argentina",
+        "anio": 1999,
+        "marca": "Reebok",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000126_foto1.webp"
+        ],
+        "fotoFrontal": "000126_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 127,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Athletic Club de Bilbao",
+        "anio": 2025,
+        "marca": "Castore",
+        "modelo": "Especial",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000127_foto1.webp"
+        ],
+        "fotoFrontal": "000127_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 128,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol sala",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "ElPozo Murcia FS",
+        "anio": 2016,
+        "marca": "Kelme",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000128_foto1.webp"
+        ],
+        "fotoFrontal": "000128_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 129,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Selección",
+        "pais": "Italia",
+        "nombre": "Selección Italiana",
+        "anio": 2016,
+        "marca": "Puma",
+        "modelo": "Visitante",
+        "jugador": "Andrea Pirlo",
+        "dorsal": "21",
+        "descripcion": "",
+        "fotos": [
+            "000129_foto1.webp",
+            "000129_foto2.webp"
+        ],
+        "fotoFrontal": "000129_foto1.webp",
+        "fotoTrasera": "000129_foto2.webp"
+    },
+    {
+        "id": 130,
+        "fechaAlta": "2026-11-30",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2009,
+        "marca": "Adidas",
+        "modelo": "Visitante",
+        "jugador": "Cristiano Ronaldo",
+        "dorsal": "9",
+        "descripcion": "",
+        "fotos": [
+            "000130_foto1.webp",
+            "000130_foto2.webp"
+        ],
+        "fotoFrontal": "000130_foto1.webp",
+        "fotoTrasera": "000130_foto2.webp"
     }
 ]
