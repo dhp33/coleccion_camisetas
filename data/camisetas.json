@@ -2520,5 +2520,25 @@
         ],
         "fotoFrontal": "000131_foto1.webp",
         "fotoTrasera": ""
+    },
+    {
+        "id": 132,
+        "fechaAlta": "2026-12-02",
+        "deporte": "Fútbol",
+        "caracter": "Selección",
+        "pais": "Inglaterra",
+        "nombre": "Selección Inglesa",
+        "anio": 1982,
+        "marca": "Admiral",
+        "modelo": "Especial",
+        "jugador": "The Rolling Stones",
+        "dorsal": "82",
+        "descripcion": "",
+        "fotos": [
+            "000132_foto1.webp",
+            "000132_foto2.webp"
+        ],
+        "fotoFrontal": "000132_foto1.webp",
+        "fotoTrasera": "000132_foto2.webp"
     }
 ]
