@@ -2540,5 +2540,318 @@
         ],
         "fotoFrontal": "000132_foto1.webp",
         "fotoTrasera": "000132_foto2.webp"
+    },
+    {
+        "id": 133,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Rugby",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Ruzzafa People",
+        "anio": 2015,
+        "marca": "Rugbier",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "22",
+        "descripcion": "",
+        "fotos": [
+            "000133_foto1.webp",
+            "000133_foto2.webp"
+        ],
+        "fotoFrontal": "000133_foto1.webp",
+        "fotoTrasera": "000133_foto2.webp"
+    },
+    {
+        "id": 134,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Inglaterra",
+        "nombre": "Liverpool FC",
+        "anio": 2007,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "Fernando Torres",
+        "dorsal": "9",
+        "descripcion": "",
+        "fotos": [
+            "000134_foto1.webp",
+            "000134_foto2.webp"
+        ],
+        "fotoFrontal": "000134_foto1.webp",
+        "fotoTrasera": "000134_foto2.webp"
+    },
+    {
+        "id": 135,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Baloncesto",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Grupo Capitol Valladolid",
+        "anio": 2007,
+        "marca": "Elements",
+        "modelo": "Entrenamiento",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000135_foto1.webp",
+            "000135_foto2.webp"
+        ],
+        "fotoFrontal": "000135_foto1.webp",
+        "fotoTrasera": "000135_foto2.webp"
+    },
+    {
+        "id": 136,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Baloncesto",
+        "caracter": "Club",
+        "pais": "Estados Unidos",
+        "nombre": "Memphis Grizzlies",
+        "anio": 2004,
+        "marca": "Champion",
+        "modelo": "Visitante",
+        "jugador": "Pau Gasol",
+        "dorsal": "16",
+        "descripcion": "",
+        "fotos": [
+            "000136_foto1.webp",
+            "000136_foto2.webp"
+        ],
+        "fotoFrontal": "000136_foto1.webp",
+        "fotoTrasera": "000136_foto2.webp"
+    },
+    {
+        "id": 137,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Baloncesto",
+        "caracter": "Selección",
+        "pais": "España",
+        "nombre": "Selección Española",
+        "anio": 2009,
+        "marca": "Li-Ning",
+        "modelo": "Especial",
+        "jugador": "",
+        "dorsal": "09",
+        "descripcion": "",
+        "fotos": [
+            "000137_foto1.webp",
+            "000137_foto2.webp"
+        ],
+        "fotoFrontal": "000137_foto1.webp",
+        "fotoTrasera": "000137_foto2.webp"
+    },
+    {
+        "id": 138,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Baloncesto",
+        "caracter": "Club",
+        "pais": "Estados Unidos",
+        "nombre": "Minnesota Timberwolves",
+        "anio": 2011,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "Ricky Rubio",
+        "dorsal": "9",
+        "descripcion": "",
+        "fotos": [
+            "000138_foto1.webp",
+            "000138_foto2.webp"
+        ],
+        "fotoFrontal": "000138_foto1.webp",
+        "fotoTrasera": "000138_foto2.webp"
+    },
+    {
+        "id": 139,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Italia",
+        "nombre": "Parma Calcio",
+        "anio": 2018,
+        "marca": "Errea",
+        "modelo": "Tercera",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000139_foto1.webp"
+        ],
+        "fotoFrontal": "000139_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 140,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Valladolid",
+        "anio": 1952,
+        "marca": "",
+        "modelo": "Visitante",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000140_foto1.webp"
+        ],
+        "fotoFrontal": "000140_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 141,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2015,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000141_foto1.webp"
+        ],
+        "fotoFrontal": "000141_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 142,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2014,
+        "marca": "Adidas",
+        "modelo": "Tercera",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000142_foto1.webp"
+        ],
+        "fotoFrontal": "000142_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 143,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2010,
+        "marca": "Adidas",
+        "modelo": "Visitante",
+        "jugador": "Xabi Alonso",
+        "dorsal": "14",
+        "descripcion": "",
+        "fotos": [
+            "000143_foto1.webp",
+            "000143_foto2.webp"
+        ],
+        "fotoFrontal": "000143_foto1.webp",
+        "fotoTrasera": "000143_foto2.webp"
+    },
+    {
+        "id": 144,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2011,
+        "marca": "Adidas",
+        "modelo": "Visitante",
+        "jugador": "Kaká",
+        "dorsal": "8",
+        "descripcion": "",
+        "fotos": [
+            "000144_foto1.webp",
+            "000144_foto2.webp"
+        ],
+        "fotoFrontal": "000144_foto1.webp",
+        "fotoTrasera": "000144_foto2.webp"
+    },
+    {
+        "id": 145,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Catarroja CF",
+        "anio": 2004,
+        "marca": "Jugui",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000145_foto1.webp"
+        ],
+        "fotoFrontal": "000145_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 146,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Italia",
+        "nombre": "AC Milan",
+        "anio": 2003,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "Andriy Shevchenko",
+        "dorsal": "7",
+        "descripcion": "",
+        "fotos": [
+            "000146_foto1.webp",
+            "000146_foto2.webp"
+        ],
+        "fotoFrontal": "000146_foto1.webp",
+        "fotoTrasera": "000146_foto2.webp"
+    },
+    {
+        "id": 147,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Deportivo Alavés",
+        "anio": 2008,
+        "marca": "Legea",
+        "modelo": "Entrenamiento",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000147_foto1.webp"
+        ],
+        "fotoFrontal": "000147_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 148,
+        "fechaAlta": "2026-12-07",
+        "deporte": "Voleibol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "AD Miguel de Cervantes",
+        "anio": 1995,
+        "marca": "Rivelf",
+        "modelo": "",
+        "jugador": "",
+        "dorsal": "2",
+        "descripcion": "",
+        "fotos": [
+            "000148_foto1.webp"
+        ],
+        "fotoFrontal": "000148_foto1.webp",
+        "fotoTrasera": ""
     }
 ]
