@@ -44,7 +44,7 @@
         "deporte": "Baloncesto",
         "caracter": "Club",
         "pais": "España",
-        "nombre": "Fórum Valladolid",
+        "nombre": "CB Valladolid",
         "anio": 1993,
         "marca": "Austral",
         "modelo": "Local",
@@ -472,7 +472,7 @@
         "anio": 1986,
         "marca": "Le Coq Sportif",
         "modelo": "Visitante",
-        "jugador": "Maradona",
+        "jugador": "Diego Armando Maradona",
         "dorsal": "10",
         "descripcion": "",
         "fotos": [
@@ -585,7 +585,7 @@
         "deporte": "Fútbol",
         "caracter": "Club",
         "pais": "Italia",
-        "nombre": "Nápoles",
+        "nombre": "SSC Nápoles",
         "anio": 2020,
         "marca": "Kappa",
         "modelo": "Tercera",
@@ -1757,7 +1757,7 @@
         "anio": 2005,
         "marca": "Lotto",
         "modelo": "Local",
-        "jugador": "Maresca",
+        "jugador": "Enzo Maresca",
         "dorsal": "14",
         "descripcion": "",
         "fotos": [
@@ -2587,7 +2587,7 @@
         "deporte": "Baloncesto",
         "caracter": "Club",
         "pais": "España",
-        "nombre": "Grupo Capitol Valladolid",
+        "nombre": "CB Valladolid",
         "anio": 2007,
         "marca": "Elements",
         "modelo": "Entrenamiento",
@@ -2852,6 +2852,400 @@
             "000148_foto1.webp"
         ],
         "fotoFrontal": "000148_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 149,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Sevilla FC",
+        "anio": 2015,
+        "marca": "New Balance",
+        "modelo": "Especial",
+        "jugador": "José Antonio Reyes",
+        "dorsal": "10",
+        "descripcion": "",
+        "fotos": [
+            "000149_foto1.webp",
+            "000149_foto2.webp"
+        ],
+        "fotoFrontal": "000149_foto1.webp",
+        "fotoTrasera": "000149_foto2.webp"
+    },
+    {
+        "id": 150,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Holanda",
+        "nombre": "Feyenoord",
+        "anio": 1992,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000150_foto1.webp"
+        ],
+        "fotoFrontal": "000150_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 151,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Valladolid",
+        "anio": 1957,
+        "marca": "",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000151_foto1.webp"
+        ],
+        "fotoFrontal": "000151_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 152,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Selección",
+        "pais": "Bosnia y Herzegovina",
+        "nombre": "Selección de Bosnia y Herzegovina",
+        "anio": 2009,
+        "marca": "Legea",
+        "modelo": "Local",
+        "jugador": "Edin Džeko",
+        "dorsal": "11",
+        "descripcion": "",
+        "fotos": [
+            "000152_foto1.webp",
+            "000152_foto2.webp"
+        ],
+        "fotoFrontal": "000152_foto1.webp",
+        "fotoTrasera": "000152_foto2.webp"
+    },
+    {
+        "id": 153,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Inglaterra",
+        "nombre": "Arsenal FC",
+        "anio": 2008,
+        "marca": "Nike",
+        "modelo": "Local",
+        "jugador": "Cesc Fábregas",
+        "dorsal": "4",
+        "descripcion": "",
+        "fotos": [
+            "000153_foto1.webp",
+            "000153_foto2.webp"
+        ],
+        "fotoFrontal": "000153_foto1.webp",
+        "fotoTrasera": "000153_foto2.webp"
+    },
+    {
+        "id": 154,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2018,
+        "marca": "Adidas",
+        "modelo": "Visitante",
+        "jugador": "Luka Modrić",
+        "dorsal": "10",
+        "descripcion": "",
+        "fotos": [
+            "000154_foto1.webp",
+            "000154_foto2.webp"
+        ],
+        "fotoFrontal": "000154_foto1.webp",
+        "fotoTrasera": "000154_foto2.webp"
+    },
+    {
+        "id": 155,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Alemania",
+        "nombre": "SSV Meschede",
+        "anio": 2009,
+        "marca": "Saller",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "8",
+        "descripcion": "",
+        "fotos": [
+            "000155_foto1.webp",
+            "000155_foto2.webp"
+        ],
+        "fotoFrontal": "000155_foto1.webp",
+        "fotoTrasera": "000155_foto2.webp"
+    },
+    {
+        "id": 156,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Balonmano",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "CB La Cañada",
+        "anio": 2004,
+        "marca": "Rasán",
+        "modelo": "Visitante",
+        "jugador": "",
+        "dorsal": "24",
+        "descripcion": "",
+        "fotos": [
+            "000156_foto1.webp",
+            "000156_foto2.webp"
+        ],
+        "fotoFrontal": "000156_foto1.webp",
+        "fotoTrasera": "000156_foto2.webp"
+    },
+    {
+        "id": 157,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2009,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "Cristiano Ronaldo",
+        "dorsal": "9",
+        "descripcion": "",
+        "fotos": [
+            "000157_foto1.webp",
+            "000157_foto2.webp"
+        ],
+        "fotoFrontal": "000157_foto1.webp",
+        "fotoTrasera": "000157_foto2.webp"
+    },
+    {
+        "id": 158,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Francia",
+        "nombre": "Olympique de Marsella",
+        "anio": 2007,
+        "marca": "Adidas",
+        "modelo": "Tercera",
+        "jugador": "Benoît Cheyrou",
+        "dorsal": "7",
+        "descripcion": "",
+        "fotos": [
+            "000158_foto1.webp",
+            "000158_foto2.webp"
+        ],
+        "fotoFrontal": "000158_foto1.webp",
+        "fotoTrasera": "000158_foto2.webp"
+    },
+    {
+        "id": 159,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "RC Celta de Vigo",
+        "anio": 2003,
+        "marca": "Umbro",
+        "modelo": "Local",
+        "jugador": "Aleksandr Mostovói",
+        "dorsal": "10",
+        "descripcion": "",
+        "fotos": [
+            "000159_foto1.webp",
+            "000159_foto2.webp"
+        ],
+        "fotoFrontal": "000159_foto1.webp",
+        "fotoTrasera": "000159_foto2.webp"
+    },
+    {
+        "id": 160,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Cádiz CF",
+        "anio": 2017,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000160_foto1.webp"
+        ],
+        "fotoFrontal": "000160_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 161,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Inglaterra",
+        "nombre": "Chelsea FC",
+        "anio": 2009,
+        "marca": "Adidas",
+        "modelo": "Visitante",
+        "jugador": "Frank Lampard",
+        "dorsal": "8",
+        "descripcion": "",
+        "fotos": [
+            "000161_foto1.webp",
+            "000161_foto2.webp"
+        ],
+        "fotoFrontal": "000161_foto1.webp",
+        "fotoTrasera": "000161_foto2.webp"
+    },
+    {
+        "id": 162,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Inglaterra",
+        "nombre": "Newcastle United",
+        "anio": 1999,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000162_foto1.webp"
+        ],
+        "fotoFrontal": "000162_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 163,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 1953,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000163_foto1.webp"
+        ],
+        "fotoFrontal": "000163_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 164,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "Italia",
+        "nombre": "SSC Nápoles",
+        "anio": 2011,
+        "marca": "Macron",
+        "modelo": "Local",
+        "jugador": "Edinson Cavani",
+        "dorsal": "7",
+        "descripcion": "",
+        "fotos": [
+            "000164_foto1.webp",
+            "000164_foto2.webp"
+        ],
+        "fotoFrontal": "000164_foto1.webp",
+        "fotoTrasera": "000164_foto2.webp"
+    },
+    {
+        "id": 165,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Selección",
+        "pais": "Alemania",
+        "nombre": "Selección Alemana",
+        "anio": 2004,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "Michael Ballack",
+        "dorsal": "13",
+        "descripcion": "",
+        "fotos": [
+            "000165_foto1.webp",
+            "000165_foto2.webp"
+        ],
+        "fotoFrontal": "000165_foto1.webp",
+        "fotoTrasera": "000165_foto2.webp"
+    },
+    {
+        "id": 166,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2013,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "Isco",
+        "dorsal": "23",
+        "descripcion": "",
+        "fotos": [
+            "000166_foto1.webp",
+            "000166_foto2.webp"
+        ],
+        "fotoFrontal": "000166_foto1.webp",
+        "fotoTrasera": "000166_foto2.webp"
+    },
+    {
+        "id": 167,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "Real Madrid",
+        "anio": 2011,
+        "marca": "Adidas",
+        "modelo": "Local",
+        "jugador": "Ángel Di María",
+        "dorsal": "22",
+        "descripcion": "",
+        "fotos": [
+            "000167_foto1.webp",
+            "000167_foto2.webp"
+        ],
+        "fotoFrontal": "000167_foto1.webp",
+        "fotoTrasera": "000167_foto2.webp"
+    },
+    {
+        "id": 168,
+        "fechaAlta": "2026-12-08",
+        "deporte": "Fútbol",
+        "caracter": "Selección",
+        "pais": "Colombia",
+        "nombre": "Selección Colombiana",
+        "anio": 1995,
+        "marca": "Umbro",
+        "modelo": "Portero",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000168_foto1.webp"
+        ],
+        "fotoFrontal": "000168_foto1.webp",
         "fotoTrasera": ""
     }
 ]
