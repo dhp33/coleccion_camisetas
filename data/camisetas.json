@@ -2849,10 +2849,11 @@
         "dorsal": "2",
         "descripcion": "",
         "fotos": [
-            "000148_foto1.webp"
+            "000148_foto1.webp",
+            "000148_foto2_1797787645538.webp"
         ],
         "fotoFrontal": "000148_foto1.webp",
-        "fotoTrasera": ""
+        "fotoTrasera": "000148_foto2_1797787645538.webp"
     },
     {
         "id": 149,
