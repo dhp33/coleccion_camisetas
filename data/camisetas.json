@@ -3248,5 +3248,43 @@
         ],
         "fotoFrontal": "000168_foto1.webp",
         "fotoTrasera": ""
+    },
+    {
+        "id": 169,
+        "fechaAlta": "2026-12-26",
+        "deporte": "Baloncesto",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "CB Perfumerías Avenida",
+        "anio": 2018,
+        "marca": "Peak",
+        "modelo": "Entrenamiento",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000169_foto1.webp"
+        ],
+        "fotoFrontal": "000169_foto1.webp",
+        "fotoTrasera": ""
+    },
+    {
+        "id": 170,
+        "fechaAlta": "2026-12-26",
+        "deporte": "Baloncesto",
+        "caracter": "Club",
+        "pais": "España",
+        "nombre": "CB Perfumerías Avenida",
+        "anio": 2018,
+        "marca": "Peak",
+        "modelo": "Entrenamiento",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000170_foto1.webp"
+        ],
+        "fotoFrontal": "000170_foto1.webp",
+        "fotoTrasera": ""
     }
 ]
