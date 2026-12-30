@@ -3286,5 +3286,24 @@
         ],
         "fotoFrontal": "000170_foto1.webp",
         "fotoTrasera": ""
+    },
+    {
+        "id": 171,
+        "fechaAlta": "2026-12-30",
+        "deporte": "Fútbol",
+        "caracter": "Árbitro",
+        "pais": "España",
+        "nombre": "Federación de Fútbol de CyL",
+        "anio": 1997,
+        "marca": "Puma",
+        "modelo": "",
+        "jugador": "",
+        "dorsal": "",
+        "descripcion": "",
+        "fotos": [
+            "000171_foto1.webp"
+        ],
+        "fotoFrontal": "000171_foto1.webp",
+        "fotoTrasera": ""
     }
 ]
